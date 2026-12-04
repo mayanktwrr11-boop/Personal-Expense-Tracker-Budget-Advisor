@@ -1,0 +1,82 @@
+PERSONAL EXPENSE TRACKER & BUDGET ADVISOR
+Python Project Report
+
+1. INTRODUCTION
+Managing personal money is important. People often make small daily purchases and may lose track of how much they spend. The Personal Expense Tracker & Budget Advisor is a menu-driven Python program that records income and expenses, organizes transactions by category, stores monthly budgets, and creates charts to make spending patterns easier to understand.
+
+2. OBJECTIVES
+- Record income and expense transactions.
+- Store transaction details permanently in a CSV file.
+- Set monthly spending limits for categories.
+- Alert the user when a category budget is reached or exceeded.
+- Calculate total income, total expenses, and remaining balance.
+- Analyze transaction data using Pandas.
+- Display spending information through charts.
+
+3. SOFTWARE AND LIBRARIES
+Programming language: Python
+Libraries: csv, json, datetime, os, pandas, matplotlib
+Editor: VS Code / IDLE
+Data files: CSV and JSON
+
+4. CONCEPTS USED
+Functions: Separate tasks such as adding income, adding expenses, validating dates, and showing summaries.
+Lists: The ExpenseTracker stores transaction objects in a list.
+Dictionaries: Budgets are stored as category-to-limit key-value pairs.
+File handling: CSV stores transactions and JSON stores budget limits.
+OOP: Transaction is the parent class. Expense and Income inherit from it.
+Polymorphism: Expense and Income each override transaction_type().
+Data analysis: Pandas DataFrames, groupby(), sum(), and filtering are used.
+Visualization: Matplotlib creates a pie chart, line chart, and histogram.
+Exception handling: try/except handles invalid numeric input, dates, and file data.
+
+5. SYSTEM DESIGN
+Transaction (parent class)
+  |-- Expense (child class)
+  |-- Income (child class)
+
+ExpenseTracker:
+- Loads and saves transactions.
+- Displays and searches transactions.
+- Calculates financial summaries.
+- Creates charts.
+
+BudgetAdvisor:
+- Loads and saves monthly category budgets.
+- Calculates spending against limits.
+- Displays budget alerts.
+
+6. WORKING
+When the program starts, it loads existing transaction and budget files. The user selects an option from the menu. Income and expenses are validated and stored as objects. After each transaction, the program updates the CSV file. Budget limits are saved in JSON. For analysis, transaction objects are converted into a Pandas DataFrame. The program groups the data by category or month and uses Matplotlib to generate charts.
+
+7. DATA FILE FORMAT
+transactions.csv columns:
+date, type, category, amount, note
+
+budgets.json example:
+{
+    "Food": 4000,
+    "Travel": 2500
+}
+
+8. SAMPLE CALCULATION
+Suppose monthly income is Rs. 30,000 and expenses are:
+Food Rs. 5,000; Travel Rs. 3,000; Shopping Rs. 6,000; Education Rs. 4,000.
+Total expenses = 5000 + 3000 + 6000 + 4000 = Rs. 18,000.
+Remaining balance = 30,000 - 18,000 = Rs. 12,000.
+
+9. EXPECTED OUTPUT
+The program displays a menu to add income, add expenses, view and search transactions, set budgets, view a financial summary, check budget status, and generate charts. Chart files are saved in the charts folder.
+
+10. ADVANTAGES
+- Easy to use.
+- Keeps records between program runs.
+- Helps identify high-spending categories.
+- Gives warnings when budgets are exceeded.
+- Demonstrates concepts from Python programming and data analysis.
+
+11. LIMITATIONS AND FUTURE SCOPE
+The program is a local educational application and does not connect to bank accounts. Future versions could add a graphical user interface, password protection, Excel export, recurring transactions, and automatic monthly budget reports.
+
+12. CONCLUSION
+The Personal Expense Tracker & Budget Advisor demonstrates how Python can be used to solve a practical everyday problem. It combines functions, data structures, object-oriented programming, file handling, data analysis, and visualization in one project.

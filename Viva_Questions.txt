@@ -1,0 +1,67 @@
+VIVA QUESTIONS AND ANSWERS
+
+1. What is the aim of this project?
+To record income and expenses, manage category budgets, calculate savings, and visualize spending.
+
+2. Which programming language is used?
+Python.
+
+3. What is a class?
+A class is a blueprint used to create objects.
+
+4. What is an object?
+An object is an instance of a class.
+
+5. What is inheritance in this project?
+Expense and Income inherit common attributes and methods from Transaction.
+
+6. What is polymorphism in this project?
+Both Expense and Income define their own transaction_type() method.
+
+7. Why is a list used?
+The tracker needs to store multiple transaction objects in one collection.
+
+8. Why is a dictionary used for budgets?
+It stores each category with its corresponding budget limit.
+
+9. Why is CSV used?
+CSV provides a simple way to save transaction records in a tabular text file.
+
+10. Why is JSON used?
+JSON stores budget settings as key-value data and is easy to read and write.
+
+11. What is Pandas?
+Pandas is a Python library used to work with structured data such as tables.
+
+12. What is a DataFrame?
+A DataFrame is a two-dimensional table with rows and columns.
+
+13. What does groupby() do?
+It groups rows that share a value, such as the same category or month, so they can be summarized.
+
+14. What is Matplotlib?
+Matplotlib is a Python library used to create charts and graphs.
+
+15. What does a pie chart show in this project?
+It shows the share of total expenses spent in each category.
+
+16. What does the line chart show?
+It compares monthly income and expenses.
+
+17. What does a histogram show?
+It shows how often expense amounts fall within different value ranges.
+
+18. What is exception handling?
+It is a way to handle errors using statements such as try and except.
+
+19. What happens if the user enters letters instead of an amount?
+The program catches the ValueError and displays a helpful message.
+
+20. Where are the files saved?
+Transactions are saved in transactions.csv, budgets in budgets.json, and charts in the charts folder.
+
+21. How is remaining balance calculated?
+Remaining balance = total income - total expenses.
+
+22. What is the future scope?
+A GUI, login system, Excel export, recurring payments, and automated reports can be added.
